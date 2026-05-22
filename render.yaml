@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: cultura-animal           # ← slug del proyecto en Render.com
+    runtime: static
+    staticPublishPath: .           # index.html está en la raíz
+    pullRequestPreviewsEnabled: false
+    buildCommand: ""               # sin build step — HTML/CSS/JS puro
+
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html   # SPA fallback (permite navegación directa a /elearning, /tienda)
+
+    headers:
+      - path: /*
+        name: Cache-Control
+        value: "public, max-age=3600"
+      - path: "/*.css"
+        name: Cache-Control
+        value: "public, max-age=86400"
+      - path: "/*.js"
+        name: Cache-Control
+        value: "public, max-age=86400"
+      - path: "/*.png"
+        name: Cache-Control
+        value: "public, max-age=604800"

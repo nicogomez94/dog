@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tienda Cultura Animal — Herramientas, shampoos y productos de peluquería canina profesional para familias perrunas.">
+  <meta property="og:title" content="Tienda — Cultura Animal">
+  <title>Tienda — Cultura Animal</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ── Navbar ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="nav-brand">
+          <span class="nb-top">🐾 Para familias perrunas</span>
+          <span class="nb-main">Cultura Animal</span>
+        </span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="elearning.html">E-Learning</a></li>
+        <li><a href="tienda.html" class="active">Tienda</a></li>
+      </ul>
+      <a href="#" target="_blank" class="btn btn-primary nav-cta"><i class="fas fa-store"></i> Ir a la Tienda</a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Inicio</a>
+    <a href="elearning.html">E-Learning</a>
+    <a href="tienda.html">Tienda</a>
+    <a href="#" target="_blank" class="btn btn-primary"><i class="fas fa-store"></i> Ir a la Tienda</a>
+  </div>
+
+  <!-- ── Page Hero ── -->
+  <section class="page-hero yellow-bg">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="container fade-in">
+      <div class="section-label yellow"><i class="fas fa-store"></i> Tienda Oficial</div>
+      <h1>Todo lo que necesitás<br><span style="color:var(--pink)">para peinar a tu perro</span></h1>
+      <p>Herramientas profesionales, shampoos y accesorios seleccionados por nuestras docentes. Los mismos productos que usamos en los cursos.</p>
+      <div class="page-hero-btns">
+        <a href="#productos" class="btn btn-primary"><i class="fas fa-search"></i> Ver productos</a>
+        <a href="#" target="_blank" class="btn btn-dark"><i class="fas fa-external-link-alt"></i> Ir a la tienda completa</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Products ── -->
+  <section class="section-pad" id="productos" style="background:var(--bg);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-label"><i class="fas fa-tag"></i> Productos</div>
+        <h2>Nuestra selección</h2>
+        <p>Cada producto fue elegido por su calidad y porque lo usamos en nuestros cursos.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filter-bar fade-in">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="tijeras">Tijeras</button>
+        <button class="filter-btn" data-filter="shampoo">Shampoos</button>
+        <button class="filter-btn" data-filter="cepillos">Cepillos</button>
+        <button class="filter-btn" data-filter="maquinas">Máquinas</button>
+        <button class="filter-btn" data-filter="accesorios">Accesorios</button>
+      </div>
+
+      <div class="products-grid">
+
+        <div class="product-card fade-in" data-category="tijeras">
+          <div class="product-thumb pink">
+            ✂️
+            <span class="product-badge pop">Popular</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-cut"></i> Tijeras</div>
+            <h3>Tijera Recta Profesional 7"</h3>
+            <p>Acero japonés inoxidable, doble tornillo de tensión. Ideal para cortes rectos y acabados.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-primary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="tijeras">
+          <div class="product-thumb cyan">
+            ✂️
+            <span class="product-badge new">Nuevo</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-cut"></i> Tijeras</div>
+            <h3>Tijera Curva 6.5"</h3>
+            <p>Diseñada para cortes con curva en patas, cabeza y lomo. Filo de larga duración.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-cyan" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="shampoo">
+          <div class="product-thumb yellow">
+            🧴
+            <span class="product-badge pop">Popular</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-flask"></i> Shampoos</div>
+            <h3>Shampoo Neutro Profesional 1L</h3>
+            <p>pH neutro, sin parabenos ni sulfatos. Apto para todo tipo de pelo y piel sensible.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-secondary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="shampoo">
+          <div class="product-thumb pink">
+            🌸
+            <span class="product-badge sale">Oferta</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-flask"></i> Shampoos</div>
+            <h3>Shampoo Antiparasitario 500ml</h3>
+            <p>Fórmula con aceite de neem y citronela. Repelente natural de pulgas y garrapatas.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-primary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="cepillos">
+          <div class="product-thumb cyan">
+            🪮
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-brush"></i> Cepillos</div>
+            <h3>Cepillo Deslizante Doble Cara</h3>
+            <p>Un lado de pines metálicos y otro de cerdas suaves. Para pelo largo y corto.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-cyan" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="cepillos">
+          <div class="product-thumb yellow">
+            🪮
+            <span class="product-badge new">Nuevo</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-brush"></i> Cepillos</div>
+            <h3>Peine de Acero con Mango</h3>
+            <p>Dientes de acero inoxidable, espaciado fino y grueso. Esencial para desenredar.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-secondary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="maquinas">
+          <div class="product-thumb pink">
+            ⚡
+            <span class="product-badge pop">Popular</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-bolt"></i> Máquinas</div>
+            <h3>Cortadora Inalámbrica Profesional</h3>
+            <p>Motor sin escobillas, bajo ruido y vibración. Incluye 4 peines guía. Carga USB-C.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-primary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="maquinas">
+          <div class="product-thumb cyan">
+            💨
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-wind"></i> Máquinas</div>
+            <h3>Secador Profesional 2400W</h3>
+            <p>3 temperaturas, 2 velocidades, boquilla concentradora y difusor. Para secado rápido y sin daño.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-cyan" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="accesorios">
+          <div class="product-thumb yellow">
+            🦺
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-tshirt"></i> Accesorios</div>
+            <h3>Delantal Impermeable</h3>
+            <p>Tela de nylon reforzado, tiras ajustables, bolsillos laterales. Talle único.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-secondary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="accesorios">
+          <div class="product-thumb pink">
+            🧤
+            <span class="product-badge new">Nuevo</span>
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-hand-sparkles"></i> Accesorios</div>
+            <h3>Guantes de Baño Masajeadores</h3>
+            <p>Silicona flexible con puntos masajeadores. Facilita el lavado y estimula la circulación.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-primary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="accesorios">
+          <div class="product-thumb cyan">
+            📦
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-box"></i> Accesorios</div>
+            <h3>Kit Inicio Peluquería Canina</h3>
+            <p>Tijera + peine + cepillo + delantal + shampoo. El kit ideal para alumnas que empiezan.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-cyan" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card fade-in" data-category="shampoo">
+          <div class="product-thumb yellow">
+            💧
+          </div>
+          <div class="product-body">
+            <div class="product-cat"><i class="fas fa-flask"></i> Shampoos</div>
+            <h3>Acondicionador Pelo Largo 500ml</h3>
+            <p>Hidratación profunda, desenreda y aporta brillo sin dejar residuo. Aroma suave a coco.</p>
+            <div class="product-footer">
+              <span class="product-price">Ver precio</span>
+              <a href="#" target="_blank" class="btn btn-secondary" style="padding:.5rem 1rem;font-size:.85rem;">Ver <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Store CTA banner ── -->
+  <section class="store-banner">
+    <div class="container fade-in">
+      <div class="section-label yellow"><i class="fas fa-external-link-alt"></i> Tienda completa</div>
+      <h2>¿Querés ver todos los productos?</h2>
+      <p>Estos son solo algunos de los productos disponibles. Accedé a la tienda completa para ver todo el catálogo con precios, stock y envíos.</p>
+      <a href="#" target="_blank" class="btn btn-primary">
+        <i class="fas fa-store"></i> Ir a la tienda completa
+      </a>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="Logo png.png" alt="Cultura Animal">
+          <p>Formamos peluqueras caninas apasionadas para que transformen su amor por los perros en una profesión.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            <a href="#" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Cursos</h4>
+          <a href="elearning.html">Curso Básico</a>
+          <a href="elearning.html">Curso Intermedio</a>
+          <a href="elearning.html">Curso Avanzado</a>
+          <a href="elearning.html">Plan Híbrido</a>
+        </div>
+        <div class="footer-col">
+          <h4>Accesos</h4>
+          <a href="elearning.html">Aula Virtual</a>
+          <a href="tienda.html">Tienda</a>
+          <a href="index.html">Inicio</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <a href="#"><i class="fab fa-whatsapp" style="color:#25D366;margin-right:.4rem"></i>WhatsApp</a>
+          <a href="#"><i class="fab fa-instagram" style="color:var(--pink);margin-right:.4rem"></i>Instagram</a>
+          <a href="#"><i class="fas fa-envelope" style="color:var(--cyan);margin-right:.4rem"></i>Email</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Cultura Animal. Todos los derechos reservados.</p>
+        <p>Hecho con <i class="fas fa-heart" style="color:var(--pink)"></i> para familias perrunas</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/TUNUMERO" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
